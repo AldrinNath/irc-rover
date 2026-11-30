@@ -8,19 +8,20 @@ A four-wheeled, independently steered rocker rover built by **Team Vicharaka (II
 
 ## My role
 
-I'm the **Technical Lead** of the team, and I personally worked on:
+I'm the **Technical Lead** of the team. My main contributions:
 
-- **Motor driver boards:** the PCBs that drive the four wheel motors and the steering/arm steppers
-- **Main power distribution:** planning how power flows from the battery to every subsystem, and wiring the rover
+- **Electronics (team project):** worked with the electronics team on the motor driver boards, planned the main power distribution, and wired the rover
 - **CAD:** the **chassis** design and the full **rover assembly** files
 
 The 6-DOF robotic arm I worked on has its own repo: **[6dof-robotic-arm](https://github.com/AldrinNath/6dof-robotic-arm)**.
 
-## Electrical system
+## Electrical system (team project)
+
+The rover's electronics were designed and built as a team by Team Vicharaka's electronics subsystem.
 
 <p align="center">
   <img src="images/pcbs.jpg" alt="Power distribution board and driver PCB renders" width="85%">
-  <br><em>Custom PCBs: power distribution board (left) and driver boards (right)</em>
+  <br><em>Team Vicharaka's custom PCBs: power distribution board (left) and driver boards (right)</em>
 </p>
 
 - **Battery:** custom **18 V 5S Li-ion pack (453 Wh)**, swappable in under 30 s
