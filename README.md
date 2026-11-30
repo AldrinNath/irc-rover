@@ -3,8 +3,18 @@
 A four-wheeled, independently steered rocker rover built by **Team Vicharaka (IISc Bangalore)** for the **International Rover Challenge (IRC)**. It is teleoperated and semi-autonomous, designed for the Mars-analogue missions: science sampling, object reconnaissance and delivery, and equipment servicing.
 
 <p align="center">
-  <img src="images/rover.jpg" alt="Vicharaka rover on grass with the arm and mast" width="45%">
+  <img src="images/rover.jpg" alt="Vicharaka rover on grass with the arm and mast" width="75%">
 </p>
+
+## 🏆 IRC 2026: 15th internationally
+
+In our **first year at the competition**, Team Vicharaka represented IISc at the **International Rover Challenge 2026** at Manipal Institute of Technology with a **six-wheel rocker-bogie rover**. We placed **15th overall internationally**, ahead of several long-established teams, including IIT Bombay's, who have competed for over five years. We scored especially well in the **Bio-Science mission** and the **EDMO mission** (robotic arm design, control and manipulation).
+
+| Team Vicharaka at IRC 2026 | Final rankings |
+| --- | --- |
+| ![Team Vicharaka with the rover at IRC 2026](images/irc2026_team.jpg) | ![IRC 2026 rankings, Vicharaka 15th](images/irc2026_rankings.jpg) |
+
+Building on that experience, the team designed the **new four-wheel rover described below** for the next season.
 
 ## My role
 
